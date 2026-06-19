@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AVIMA — Legal</title>
+  <meta name="description" content="AVIMA legal documents: Privacy Policy and Terms of Use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: #0f0f12;
+      color: #f3f3f6;
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+    }
+    ::selection { background: oklch(0.42 0.15 350); }
+    .wrap { width: 100%; max-width: 640px; }
+    .brand {
+      display: flex; align-items: center; gap: 14px; margin-bottom: 40px;
+    }
+    .brand svg { width: 44px; height: 44px; }
+    .brand .name { font-size: 26px; font-weight: 700; letter-spacing: 0.5px; }
+    h1 { font-size: 20px; font-weight: 600; margin-bottom: 6px; }
+    .sub { color: #9a9aa3; font-size: 15px; margin-bottom: 32px; }
+    .cards { display: grid; gap: 16px; }
+    a.card {
+      display: flex; align-items: center; gap: 18px;
+      padding: 22px 24px;
+      background: #18181c;
+      border: 1px solid #2a2a31;
+      border-radius: 14px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color .15s, background .15s, transform .15s;
+    }
+    a.card:hover { border-color: oklch(0.55 0.15 350); background: #1d1d22; transform: translateY(-2px); }
+    a.card .icon {
+      width: 42px; height: 42px; flex: none;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #7b2ff7, #f72fb0);
+      color: #fff;
+    }
+    a.card .icon svg { width: 22px; height: 22px; }
+    a.card .title { font-size: 16px; font-weight: 600; }
+    a.card .desc { font-size: 14px; color: #9a9aa3; margin-top: 2px; }
+    a.card .arrow { margin-left: auto; color: #6a6a73; font-size: 20px; }
+    footer { margin-top: 40px; color: #6a6a73; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b2ff7"/><stop offset="0.5" stop-color="#f72fb0"/><stop offset="1" stop-color="#2f6cf7"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="#0f0f12"/><path d="M50 30 L70 70 H30 Z" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="round"/></svg>
+      <span class="name">AVIMA</span>
+    </div>
+
+    <h1>Legal</h1>
+    <p class="sub">Last updated: June 19, 2026</p>
+
+    <div class="cards">
+      <a class="card" href="privacy.html">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+        <span>
+          <span class="title">Privacy Policy</span>
+          <span class="desc">How we collect, use, and protect your data.</span>
+        </span>
+        <span class="arrow">&rarr;</span>
+      </a>
+      <a class="card" href="terms.html">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h8"/></svg></span>
+        <span>
+          <span class="title">Terms of Use</span>
+          <span class="desc">The rules for using AVIMA.</span>
+        </span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </div>
+
+    <footer>&copy; 2026 AVIMA. All rights reserved.</footer>
+  </div>
+</body>
+</html>
